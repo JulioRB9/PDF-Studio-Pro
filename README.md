@@ -1,6 +1,5 @@
-# PDF-Studio-Pro
-Script PYTHON para editar una parte de un PDF, sin tener que pagar suscripcion de aplicacion de PDF
-# PDF Studio Pro — Editor y Automatizador Web de PDFs (Python)
+# PDF Studio Pro 
+#— Editor y Automatizador Web de PDFs (Python)
 
 Aplicación web autocontenida desarrollada en **Python (FastAPI + PyMuPDF)** diseñada para editar textos en archivos PDF operativos (como etiquetas logísticas, guías de envío y documentos generados por ERP/SAP), realizar reemplazos masivos en todas las páginas, generar series automáticas de cajas e imprimir el documento final sin dañar códigos QR ni bordes.
 
