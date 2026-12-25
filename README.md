@@ -131,7 +131,7 @@ Ideal para llenar espacios en blanco como *Guía*, *Paquetería*, *Flete* u *Obs
 Ideal para actualizar leyendas, avisos legales o números de póliza en documentos multipágina:
 1. Abre la pestaña **Automatizar** en el panel derecho.
 2. En la tarjeta **Reemplazar en Todas las Páginas**:
-   * Escribe o pega el texto original en **Texto a buscar** (ejemplo: `MERCANCIA ASEGURADA POR SURA POLIZA 3-301-500002870 / 5`), o usa el botón **Usar texto seleccionado** si ya diste clic sobre él.
+   * Escribe o pega el texto original en **Texto a buscar** (ejemplo: `TEXTO MODIFICAR SELECCIONADO`), o usa el botón **Usar texto seleccionado** si ya diste clic sobre él.
    * Escribe el texto sustituto en **Nuevo texto de reemplazo** *(o déjalo en blanco para eliminarlo de todas las páginas)*.
    * Mantén activas las opciones **Conservar fuente, tamaño y color originales** y **Tolerar espacios** (esto permite que `3-301-500002870 / 5` coincida aunque en el PDF aparezca sin espacios como `3-301-500002870/5`).
 3. Haz clic en **Aplicar en todas las páginas**. La notificación te indicará cuántas coincidencias fueron actualizadas.
