@@ -162,7 +162,7 @@ El siguiente ejemplo reemplaza la póliza en todas las páginas y genera automá
 ```bash
 curl -X POST "http://localhost:8000/api/automate/edit" \
   -F "file=@documento_original.pdf" \
-  -F 'edits_json=[{"type":"replace_all","original_text":"MERCANCIA ASEGURADA POR SURA POLIZA 3-301-500002870 / 5","new_text":"MERCANCIA ASEGURADA POR SURA POLIZA 3-301-999999999/1","flexible_spaces":true,"use_original_style":true}]' \
+  -F 'edits_json=[{"type":"replace_all","original_text":"MODIFICAR TEXTO","new_text":"MODIFICAR TEXTO","flexible_spaces":true,"use_original_style":true}]' \
   -F "batch_total_boxes=4" \
   --output documento_automatizado.pdf
 ```
