@@ -1398,7 +1398,7 @@ FRONTEND_HTML = r"""<!DOCTYPE html>
           </div>
           <h2 class="text-lg font-bold text-slate-800 mb-1">Sube tu archivo PDF para editarlo</h2>
           <p class="text-sm text-slate-500 mb-5">
-            Arrastra aquí tu etiqueta o documento (ej. <span class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">GDLALM57 S4P0000679527_1.pdf</span>) o haz clic para seleccionarlo.
+            Arrastra aquí tu etiqueta o documento (ej. <span class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">Archivo.pdf</span>) o haz clic para seleccionarlo.
           </p>
           <button type="button" onclick="openUploadDialog()"
             class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold shadow-sm transition">
