@@ -1,3 +1,6 @@
+## 📱 Conecta conmigo
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JulioRB9)
 # PDF Studio Pro — Editor y Automatizador Web de PDFs
 
 Aplicación web autocontenida desarrollada en **Python (FastAPI + PyMuPDF)** diseñada para editar textos en archivos PDF operativos (como etiquetas logísticas, guías de envío y documentos generados por ERP/SAP), adaptar su formato físico de página, realizar reemplazos masivos en todas las páginas, generar series automáticas de cajas e imprimir el documento final sin dañar códigos QR ni bordes.
